@@ -1,0 +1,256 @@
+%-------------------------
+% Resume in Latex
+% Based off of: https://github.com/sb2nov/resume (Jake's Resume)
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage[T1]{fontenc}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubheadingTech}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Rishika Agarwal} \\ \vspace{2pt}
+    \small Freiburg, Germany $|$ +49 15510228856 \\ \vspace{2pt}
+    \small
+    \faEnvelope\ \href{mailto:ra145@email.uni-freiburg.de}{\underline{ra145@email.uni-freiburg.de}} \quad
+    \faLinkedin\ \href{https://linkedin.com/in/rishika-alok-agarwal}{\underline{rishika-alok-agarwal}} \quad
+    \faGithub\ \href{https://github.com/Rishika-Agarwall}{\underline{Rishika-Agarwall}} \quad
+    \faGlobe\ \href{https://rishika-agarwall.github.io}{\underline{rishika-agarwall.github.io}}
+\end{center}
+\vspace{-8pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Albert Ludwigs University Of Freiburg}{Freiburg, Germany}
+      {Master of Science in Computer Science}{Oct 2025 - Present}
+      \resumeItemListStart
+        \resumeItem{Coursework: Machine Learning, Deep Learning, Digital Health, Reinforcement Learning, AutoML, Foundations of Artificial Intelligence.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Fr. Conceicao Rodrigues Institute Of Technology, Vashi}{Mumbai University, India}
+      {Bachelor of Engineering in Computer Engineering}{July 2019 - June 2023}
+      \resumeItemListStart
+        \resumeItem{Coursework: Computer Engineering, Data Structures, Object Oriented Programming, Database Management Systems.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Python, Java, SQL, HTML, CSS} \\
+     \textbf{Data \& ML}{: PyTorch, TensorFlow, Machine Learning, Deep Learning, Large Language Models (LLMs), Explainable AI (XAI), Agentic AI, Multimodal Machine Learning, Speech Technologies, Representation Learning} \\
+     \textbf{Frameworks \& Tools}{: Django, Spring Boot, React, Flutter, RAG Systems, Prompt Engineering, LLM Orchestration, Ollama (Qwen 2.5), Sentence Transformers, GCP, AWS EC2} \\
+     \textbf{Version Control}{: Git, GitLab} \\
+     \textbf{Languages}{: English (C1/Fluent), German (Conversational/Improving)}
+    }}
+ \end{itemize}
+ \vspace{-10pt}
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheadingTech
+      {Fraunhofer ISE}{Freiburg, Germany}
+      {Research Assistant}{Sep 2026 -- Present}
+      {Python, Computer Vision, Deconvolution, Image Deblurring, PSF Prediction}
+      \resumeItemListStart
+        \resumeItem{Collaborating on computer vision techniques to enhance research outcomes in solar energy systems.}
+        \resumeItem{Working on image deblurring and Point Spread Function (PSF) prediction using Python deconvolution approaches to develop advanced models.}
+        \resumeItem{Contributing to an agent-first workflow at Fraunhofer ISE to support research and model development.}
+      \resumeItemListEnd
+
+    \resumeSubheadingTech
+      {Arnold IT Systems GmbH}{Freiburg, Germany}
+      {Working Student (AI/ML)}{Jun 2026 -- Present}
+      {Python, LLMs, Sentence Transformers, 3D Neural Networks}
+      \resumeItemListStart
+        \resumeItem{Developing an AI-powered search engine to retrieve CAD files most relevant to user queries.}
+        \resumeItem{Utilizing local LLMs (Qwen 2.5) via Ollama for data cleaning and preprocessing.}
+        \resumeItem{Implementing sentence transformers (BAAI/bge-m3) and the Uni3D neural network model for advanced feature extraction.}
+        \resumeItem{Enhancing search retrieval accuracy by integrating Reciprocal Rank Fusion (RRF) and reranking techniques.}
+      \resumeItemListEnd
+
+    \resumeSubheadingTech
+      {University Medical Center Freiburg}{Freiburg, Germany}
+      {Research Volunteer}{May 2026 -- Jul 2026}
+      {Python, LLMs, Prompt Engineering, RAG Systems}
+      \resumeItemListStart
+        \resumeItem{Collaborated on an educational psycho-oncological support assistant prototype (''Krebs neu denken'') under the supervision of Dr. Hendrik Mothes.}
+        \resumeItem{Researched state-of-the-art in Human-AI Interaction and Explainable AI (XAI) to design structured prompt instructions and system boundaries that reduce hallucination rates.}
+        \resumeItem{Configured safety-first RAG and knowledge base pipelines focused on transparent, explainable psychoeducation while strictly avoiding diagnostic recommendations.}
+      \resumeItemListEnd
+
+    \resumeSubheadingTech
+      {Accenture Solutions Pvt. Ltd}{Mumbai, India}
+      {Associate Software Engineer / Packaged App Development Associate}{Aug 2023 -- Sep 2025}
+      {Java, Low Code Applications}
+      \resumeItemListStart
+        \resumeItem{Completed professional training in Java application development.}
+        \resumeItem{Maintained application stability and monitored database configurations for enterprise clients, resolving technical issues to ensure system uptime.}
+        \resumeItem{Collaborated with cross functional teams in regular meetings, keeping documentation and communications current across changing requirements.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\newpage
+
+%-----------PROJECTS-----------
+\section{Personal Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Educational GPT Prototype} $|$ \textit{\textbf{Python, LLMs, RAG}}}{May 2026 -- Jul 2026}
+          \resumeItemListStart
+            \resumeItem{Collaborated on an educational psycho-oncological support assistant prototype (''Krebs neu denken'') under the supervision of Dr. Hendrik Mothes at the University Medical Center Freiburg.}
+            \resumeItem{Researched state-of-the-art in Human-AI Interaction and Explainable AI (XAI) to design structured prompt instructions and system boundaries that reduce hallucination rates.}
+            \resumeItem{Configured safety-first RAG and knowledge base pipelines focused on transparent, explainable psychoeducation while strictly avoiding diagnostic recommendations.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Conversational Translator for English and German} $|$ \textit{\textbf{Flutter, React, Android Studio}}}{Aug 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a real time conversational translator for English and German, integrating speech detection and text translation capabilities.}
+            \resumeItem{GitHub: \href{https://github.com/Rishika-Agarwall/R-voice_translator}{\underline{View link}}}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Product Matching System} $|$ \textit{\textbf{Python, WebScraping, SQL}}}{Jun 2022 -- Apr 2023}
+          \resumeItemListStart
+            \resumeItem{Engineered a robust system for visual product identification, utilizing image processing to compare and link items across disparate retail inventories.}
+            \resumeItem{Optimized data parsing and matching logic to handle large datasets, ensuring high accuracy in linking similar products.}
+            \resumeItem{Coauthored research on efficient product image matching and data integration within e commerce platforms (In Progress).}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Jarvis Voice Assistant} $|$ \textit{\textbf{Python, PyAudio, NLP}}}{Jan 2022 -- Dec 2022}
+          \resumeItemListStart
+            \resumeItem{Developed a Python based voice assistant with core functionality for task automation and information retrieval.}
+            \resumeItem{Implemented voice command processing to manage tasks such as time inquiries, media playback, and web browsing.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Examcell Portal Automation} $|$ \textit{\textbf{Python, SQL, React, Chatbot Integration}}}{Jan 2021 -- Jun 2022}
+          \resumeItemListStart
+            \resumeItem{Developed an automated administrative portal to streamline university examination cell workflows, significantly reducing manual data overhead.}
+            \resumeItem{Implemented an interactive chatbot and structured form validation features to guide student queries and verify digital submissions automatically.}
+            \resumeItem{Maintained a version controlled repository with collaborative team contributions via Git, documenting system features for administrator onboarding.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Eye I Still Know An App For The Blind} $|$ \textit{\textbf{Python, TensorFlow, Django}}}{Aug 2020 -- Dec 2021}
+          \resumeItemListStart
+            \resumeItem{Created an AI powered assistive application for visually impaired users, featuring voice commands and facial recognition capabilities.}
+            \resumeItem{Integrated obstacle detection through real time image scanning, enhancing user safety and navigation.}
+            \resumeItem{Coauthored research on this AI powered aid published in International Journal of Engineering and Management Research (IJEMR), Jan 2021.}
+            \resumeItem{GitHub: \href{https://github.com/Rishika-Agarwall/Eye-I-_Still_Know}{\underline{View link}}}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Eye(I) Still Know An App for the blind}{}
+      {International Journal Of Engineering And Management Research (IJEMR)}{Jan 2021}
+      \resumeItemListStart
+        \resumeItem{Coauthored research on an AI powered aid for the visually impaired, detailing its features including voice commands, image scanning for obstacle detection, and facial recognition.}
+        \resumeItem{Certificate of Publication: \href{https://drive.google.com/file/d/1Px6tiUzst4vYTxbQSw0ftBJ30951a8ux/view}{\underline{View link}}}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Product Matching System}{}
+      {Research Paper}{In Progress}
+      \resumeItemListStart
+        \resumeItem{Coauthored research on efficient product image matching and data integration within e commerce platforms, contributing to advancements in retail technology.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}
