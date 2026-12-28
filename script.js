@@ -82,10 +82,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const defaultPosts = [
     {
       id: 5,
-      title: 'Shared-Encoder U-Net for Joint PSF Prediction and Image Deblurring',
-      category: 'Research Observation',
+      title: 'Literature Notes: U-Net Architectures for Image Deblurring',
+      category: 'Literature Review',
       date: 'December 28, 2026',
-      content: 'As part of my current research at Fraunhofer ISE, I have been exploring deep learning approaches for image deblurring and Point Spread Function (PSF) prediction. A central architecture I have been experimenting with is a shared-encoder U-Net that jointly handles both tasks: (1) Why U-Net Works Well for Deblurring: Image deblurring requires capturing both global blur structure (wide spatial context) and fine local texture (sharp edges). U-Net\'s symmetric encoder-decoder topology naturally addresses this—the contracting encoder extracts multi-scale semantic and degradation features, while the expanding decoder reconstructs high-resolution sharp outputs using skip connections that preserve fine spatial details lost during downsampling. (2) Shared-Encoder Multi-Task Design: Instead of training two completely isolated networks for PSF estimation and image restoration, using a shared encoder forces the latent representation to encode the underlying optical degradation (the blur kernel / PSF) alongside image content. This multi-task coupling acts as an inductive bias, helping guide the deblurring decoder with blur-aware features while reducing redundant parameter count. (3) Key ArXiv Literature: Several landmark papers build directly on U-Net-style architectures for single-image deblurring. Notably, MIMO-UNet — "Rethinking Coarse-to-Fine Approach in Single Image Deblurring" (Cho et al., ICCV 2021, https://arxiv.org/abs/2108.05054) demonstrates how a single U-Net with multi-scale inputs, multi-scale outputs, and Asymmetric Feature Fusion (AFF) can replicate stacked coarse-to-fine networks at much lower computational cost. Similarly, NAFNet — "Simple Baselines for Image Restoration" (Chen et al., 2022, https://arxiv.org/abs/2204.04676) simplifies U-Net restoration blocks by replacing traditional nonlinear activations with SimpleGate, achieving strong deblurring benchmarks efficiently. Ongoing experiments evaluate how well the shared latent features balance PSF estimation accuracy against final restored image sharpness.'
+      content: 'As part of my broader research into computer vision and image restoration (including Point Spread Function concepts and deblurring), I reviewed how U-Net architectures are applied to single-image deblurring. U-Net\'s encoder-decoder design with skip connections makes it well-suited for capturing both broad blur structure and fine spatial details. Notable open-source arXiv references include MIMO-UNet — "Rethinking Coarse-to-Fine Approach in Single Image Deblurring" (Cho et al., ICCV 2021, https://arxiv.org/abs/2108.05054), which handles multi-scale inputs and outputs inside a single U-Net, and NAFNet — "Simple Baselines for Image Restoration" (Chen et al., 2022, https://arxiv.org/abs/2204.04676), which simplifies U-Net blocks by removing traditional nonlinear activations for efficient restoration.'
     },
     {
       id: 4,
@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
   
   // Load posts from localStorage or load defaults
   let posts = JSON.parse(localStorage.getItem('research_posts'));
-  const currentVersion = '8'; // Force reset cache for new Fraunhofer ISE research log
+  const currentVersion = '9'; // Force reset cache for updated non-disclosive research log
   const savedVersion = localStorage.getItem('posts_version');
   
   if (!posts || posts.length === 0 || savedVersion !== currentVersion) {
